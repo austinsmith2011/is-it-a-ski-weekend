@@ -1,8 +1,8 @@
 {
   "answer": "NO",
-  "score": 10,
+  "score": 30,
   "best_day": "Saturday",
-  "why": "Not enough snow on the ground yet (9\" at the SNOTEL).",
+  "why": "Not enough snow on the ground yet (14\" at the SNOTEL).",
   "color": "#ef4444",
   "rgb": [
     239,
@@ -15,34 +15,34 @@
     {
       "date": "2026-12-12",
       "day": "Saturday",
-      "score": 10,
-      "lead_days": 4,
+      "score": 30,
+      "lead_days": 3,
       "flags": [
         "thin_base"
       ],
       "points": {
         "base": {
-          "score": 74.56388063918055,
-          "fresh_cm": 27.4,
-          "fresh_effective_cm": 27.4,
+          "score": 74.2568084586247,
+          "fresh_cm": 27.1,
+          "fresh_effective_cm": 27.1,
           "last_ruin": "2026-12-10T16:00:00",
-          "ruin_started": "2026-12-09T06:00:00",
+          "ruin_started": "2026-12-09T07:00:00",
           "ruin_kind": "rain",
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 6,
-          "max_freezing_level_ft": 2264,
+          "max_gust_kmh": 5,
+          "max_freezing_level_ft": 1805,
           "notes": []
         },
         "upper": {
-          "score": 99.91656541055164,
-          "fresh_cm": 185.3,
-          "fresh_effective_cm": 141.8,
+          "score": 99.88610232416079,
+          "fresh_cm": 173.9,
+          "fresh_effective_cm": 135.6,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 6,
-          "max_freezing_level_ft": 2264,
+          "max_gust_kmh": 5,
+          "max_freezing_level_ft": 1805,
           "notes": []
         }
       }
@@ -50,40 +50,40 @@
     {
       "date": "2026-12-13",
       "day": "Sunday",
-      "score": 10,
-      "lead_days": 5,
+      "score": 30,
+      "lead_days": 4,
       "flags": [
         "thin_base"
       ],
       "points": {
         "base": {
-          "score": 74.06300868133518,
-          "fresh_cm": 34.2,
-          "fresh_effective_cm": 27.0,
+          "score": 80.04519061947862,
+          "fresh_cm": 39.6,
+          "fresh_effective_cm": 32.2,
           "last_ruin": "2026-12-10T16:00:00",
-          "ruin_started": "2026-12-09T06:00:00",
+          "ruin_started": "2026-12-09T07:00:00",
           "ruin_kind": "rain",
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 9,
-          "max_freezing_level_ft": 3150,
+          "max_gust_kmh": 7,
+          "max_freezing_level_ft": 3051,
           "notes": []
         },
         "upper": {
-          "score": 99.81855311523185,
-          "fresh_cm": 199.0,
-          "fresh_effective_cm": 126.2,
+          "score": 99.7951146683222,
+          "fresh_cm": 193.4,
+          "fresh_effective_cm": 123.8,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 9,
-          "max_freezing_level_ft": 3150,
+          "max_gust_kmh": 7,
+          "max_freezing_level_ft": 3051,
           "notes": []
         }
       }
     }
   ],
-  "base_depth_in": 9.0,
+  "base_depth_in": 14.0,
   "avalanche": {
     "zone": "West Slopes North",
     "level": 4,
@@ -92,7 +92,7 @@
     "end_date": "2026-12-09T02:00:00",
     "link": "https://nwac.us/forecasts/avalanche/west-slopes-north"
   },
-  "updated_at": "2026-12-07T20:28-08:00",
+  "updated_at": "2026-12-08T10:42-08:00",
   "data_age_note": null,
   "version": "0.1.0"
 }
