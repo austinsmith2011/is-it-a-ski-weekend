@@ -34,9 +34,9 @@
           "notes": []
         },
         "upper": {
-          "score": 99.92765108438142,
-          "fresh_cm": 190.0,
-          "fresh_effective_cm": 144.6,
+          "score": 99.91656541055164,
+          "fresh_cm": 185.3,
+          "fresh_effective_cm": 141.8,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
@@ -69,9 +69,9 @@
           "notes": []
         },
         "upper": {
-          "score": 99.83685319086777,
-          "fresh_cm": 203.7,
-          "fresh_effective_cm": 128.4,
+          "score": 99.81855311523185,
+          "fresh_cm": 199.0,
+          "fresh_effective_cm": 126.2,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
@@ -92,7 +92,7 @@
     "end_date": "2026-12-09T02:00:00",
     "link": "https://nwac.us/forecasts/avalanche/west-slopes-north"
   },
-  "updated_at": "2026-12-07T19:05-08:00",
+  "updated_at": "2026-12-07T20:28-08:00",
   "data_age_note": null,
   "version": "0.1.0"
 }
