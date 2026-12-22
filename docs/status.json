@@ -1,8 +1,8 @@
 {
   "answer": "YES",
-  "score": 98,
+  "score": 99,
   "best_day": "Saturday",
-  "why": "Saturday looks best: about 43\" of new snow up high this week; cold, freezing level near 3,300 ft.",
+  "why": "Saturday looks best: about 58\" of new snow up high this week.",
   "color": "#22c55e",
   "rgb": [
     34,
@@ -15,32 +15,32 @@
     {
       "date": "2026-12-26",
       "day": "Saturday",
-      "score": 98,
+      "score": 99,
       "lead_days": 3,
       "flags": [],
       "points": {
         "base": {
-          "score": 96.28707421918324,
-          "fresh_cm": 88.5,
-          "fresh_effective_cm": 65.9,
+          "score": 97.73591617238296,
+          "fresh_cm": 107.4,
+          "fresh_effective_cm": 75.8,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 16,
-          "max_freezing_level_ft": 3347,
+          "max_gust_kmh": 13,
+          "max_freezing_level_ft": 4462,
           "notes": []
         },
         "upper": {
-          "score": 98.47503694126128,
-          "fresh_cm": 110.4,
-          "fresh_effective_cm": 83.7,
+          "score": 99.47027104770325,
+          "fresh_cm": 146.8,
+          "fresh_effective_cm": 104.8,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 16,
-          "max_freezing_level_ft": 3347,
+          "max_gust_kmh": 13,
+          "max_freezing_level_ft": 4462,
           "notes": []
         }
       }
@@ -48,32 +48,32 @@
     {
       "date": "2026-12-27",
       "day": "Sunday",
-      "score": 98,
+      "score": 99,
       "lead_days": 4,
       "flags": [],
       "points": {
         "base": {
-          "score": 96.27219277300955,
-          "fresh_cm": 94.0,
-          "fresh_effective_cm": 65.8,
+          "score": 98.0873395359157,
+          "fresh_cm": 114.0,
+          "fresh_effective_cm": 79.1,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
           "max_gust_kmh": 5,
-          "max_freezing_level_ft": 2690,
+          "max_freezing_level_ft": 2953,
           "notes": []
         },
         "upper": {
-          "score": 98.3802526407732,
-          "fresh_cm": 116.5,
-          "fresh_effective_cm": 82.5,
+          "score": 99.50176818286484,
+          "fresh_cm": 152.8,
+          "fresh_effective_cm": 106.0,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
           "max_gust_kmh": 5,
-          "max_freezing_level_ft": 2690,
+          "max_freezing_level_ft": 2953,
           "notes": []
         }
       }
@@ -88,7 +88,7 @@
     "end_date": "2026-12-23T02:00:00",
     "link": "https://nwac.us/forecasts/avalanche/west-slopes-north"
   },
-  "updated_at": "2026-12-22T02:26-08:00",
+  "updated_at": "2026-12-22T11:26-08:00",
   "data_age_note": null,
   "version": "0.1.0"
 }
