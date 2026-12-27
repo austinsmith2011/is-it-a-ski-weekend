@@ -2,7 +2,7 @@
   "answer": "YES",
   "score": 100,
   "best_day": "Sunday",
-  "why": "About 78\" of new snow up high this week; cold, freezing level near 3,800 ft; avy danger Considerable, pick terrain carefully.",
+  "why": "About 74\" of new snow up high this week; cold, freezing level near 3,600 ft; avy danger Considerable, pick terrain carefully.",
   "color": "#22c55e",
   "rgb": [
     34,
@@ -20,27 +20,27 @@
       "flags": [],
       "points": {
         "base": {
-          "score": 99.24676635516995,
-          "fresh_cm": 125.0,
-          "fresh_effective_cm": 97.8,
+          "score": 99.10763480076909,
+          "fresh_cm": 121.6,
+          "fresh_effective_cm": 94.4,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
-          "day_rain_mm": 1.1,
-          "max_gust_kmh": 59,
-          "max_freezing_level_ft": 4265,
+          "day_rain_mm": 0.0,
+          "max_gust_kmh": 68,
+          "max_freezing_level_ft": 4003,
           "notes": []
         },
         "upper": {
-          "score": 99.96021756572588,
-          "fresh_cm": 198.2,
-          "fresh_effective_cm": 156.6,
+          "score": 99.93335197158811,
+          "fresh_cm": 187.8,
+          "fresh_effective_cm": 146.3,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
           "max_gust_kmh": 52,
-          "max_freezing_level_ft": 3839,
+          "max_freezing_level_ft": 3609,
           "notes": []
         }
       }
@@ -55,7 +55,7 @@
     "end_date": "2026-12-28T02:00:00",
     "link": "https://nwac.us/forecasts/avalanche/west-slopes-north"
   },
-  "updated_at": "2026-12-27T05:33-08:00",
+  "updated_at": "2026-12-27T11:52-08:00",
   "data_age_note": null,
   "version": "0.1.0"
 }
