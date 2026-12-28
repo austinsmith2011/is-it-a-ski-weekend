@@ -1,8 +1,8 @@
 {
   "answer": "YES",
-  "score": 100,
+  "score": 99,
   "best_day": "Sunday",
-  "why": "About 74\" of new snow up high this week; cold, freezing level near 3,600 ft; avy danger Considerable, pick terrain carefully.",
+  "why": "Sunday looks best: about 58\" of new snow up high this week; cold, freezing level near 2,500 ft; avy danger Considerable, pick terrain carefully.",
   "color": "#22c55e",
   "rgb": [
     34,
@@ -10,37 +10,70 @@
     94
   ],
   "powder_alert": true,
-  "confidence": "high",
+  "confidence": "low",
   "weekend": [
     {
-      "date": "2026-12-27",
-      "day": "Sunday",
-      "score": 100,
-      "lead_days": -1,
+      "date": "2027-01-02",
+      "day": "Saturday",
+      "score": 87,
+      "lead_days": 5,
       "flags": [],
       "points": {
         "base": {
-          "score": 99.10763480076909,
-          "fresh_cm": 121.6,
-          "fresh_effective_cm": 94.4,
-          "last_ruin": null,
-          "ruin_started": null,
-          "ruin_kind": null,
+          "score": 72.85968703107714,
+          "fresh_cm": 41.3,
+          "fresh_effective_cm": 26.1,
+          "last_ruin": "2026-12-28T16:00:00",
+          "ruin_started": "2026-12-28T13:00:00",
+          "ruin_kind": "rain",
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 68,
-          "max_freezing_level_ft": 4003,
+          "max_gust_kmh": 7,
+          "max_freezing_level_ft": 2822,
           "notes": []
         },
         "upper": {
-          "score": 99.93335197158811,
-          "fresh_cm": 187.8,
-          "fresh_effective_cm": 146.3,
+          "score": 95.72975934136639,
+          "fresh_cm": 118.1,
+          "fresh_effective_cm": 63.1,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 52,
-          "max_freezing_level_ft": 3609,
+          "max_gust_kmh": 7,
+          "max_freezing_level_ft": 2822,
+          "notes": []
+        }
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "day": "Sunday",
+      "score": 99,
+      "lead_days": 6,
+      "flags": [],
+      "points": {
+        "base": {
+          "score": 98.54082649058682,
+          "fresh_cm": 103.7,
+          "fresh_effective_cm": 84.5,
+          "last_ruin": "2026-12-28T16:00:00",
+          "ruin_started": "2026-12-28T13:00:00",
+          "ruin_kind": "rain",
+          "day_rain_mm": 0.0,
+          "max_gust_kmh": 14,
+          "max_freezing_level_ft": 2461,
+          "notes": []
+        },
+        "upper": {
+          "score": 99.60979374239778,
+          "fresh_cm": 146.7,
+          "fresh_effective_cm": 110.9,
+          "last_ruin": null,
+          "ruin_started": null,
+          "ruin_kind": null,
+          "day_rain_mm": 0.0,
+          "max_gust_kmh": 14,
+          "max_freezing_level_ft": 2461,
           "notes": []
         }
       }
@@ -55,7 +88,7 @@
     "end_date": "2026-12-28T02:00:00",
     "link": "https://nwac.us/forecasts/avalanche/west-slopes-north"
   },
-  "updated_at": "2026-12-27T11:52-08:00",
+  "updated_at": "2026-12-27T17:18-08:00",
   "data_age_note": null,
   "version": "0.1.0"
 }
