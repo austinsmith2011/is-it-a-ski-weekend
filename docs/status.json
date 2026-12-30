@@ -1,8 +1,8 @@
 {
   "answer": "YES",
-  "score": 96,
+  "score": 95,
   "best_day": "Saturday",
-  "why": "Saturday looks best: about 55\" of new snow up high this week; cold, freezing level near 3,000 ft; avy danger Considerable, pick terrain carefully.",
+  "why": "Saturday looks best: about 52\" of new snow up high this week; cold, freezing level near 3,000 ft; avy danger Considerable, pick terrain carefully.",
   "color": "#22c55e",
   "rgb": [
     34,
@@ -15,14 +15,14 @@
     {
       "date": "2027-01-02",
       "day": "Saturday",
-      "score": 96,
+      "score": 95,
       "lead_days": 2,
       "flags": [],
       "points": {
         "base": {
-          "score": 92.47094010566249,
-          "fresh_cm": 88.8,
-          "fresh_effective_cm": 51.7,
+          "score": 90.69250317177806,
+          "fresh_cm": 82.6,
+          "fresh_effective_cm": 47.5,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
@@ -32,9 +32,9 @@
           "notes": []
         },
         "upper": {
-          "score": 98.24990480081853,
-          "fresh_cm": 140.4,
-          "fresh_effective_cm": 80.9,
+          "score": 97.64021577213214,
+          "fresh_cm": 131.8,
+          "fresh_effective_cm": 74.9,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
@@ -48,14 +48,14 @@
     {
       "date": "2027-01-03",
       "day": "Sunday",
-      "score": 90,
+      "score": 93,
       "lead_days": 3,
       "flags": [],
       "points": {
         "base": {
-          "score": 83.68605626509927,
-          "fresh_cm": 62.2,
-          "fresh_effective_cm": 36.3,
+          "score": 88.60619044991715,
+          "fresh_cm": 67.5,
+          "fresh_effective_cm": 43.4,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
@@ -65,9 +65,9 @@
           "notes": []
         },
         "upper": {
-          "score": 94.52238281584695,
-          "fresh_cm": 103.7,
-          "fresh_effective_cm": 58.1,
+          "score": 95.55593194312651,
+          "fresh_cm": 105.2,
+          "fresh_effective_cm": 62.3,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
@@ -88,7 +88,7 @@
     "end_date": "2026-12-31T02:00:00",
     "link": "https://nwac.us/forecasts/avalanche/west-slopes-north"
   },
-  "updated_at": "2026-12-30T12:18-08:00",
+  "updated_at": "2026-12-30T15:44-08:00",
   "data_age_note": null,
   "version": "0.1.0"
 }
