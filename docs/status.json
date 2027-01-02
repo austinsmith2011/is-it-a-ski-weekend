@@ -1,8 +1,8 @@
 {
   "answer": "YES",
-  "score": 95,
+  "score": 97,
   "best_day": "Sunday",
-  "why": "Sunday looks best: about 46\" of new snow up high this week; cold, freezing level near 2,700 ft; avy danger Considerable, pick terrain carefully.",
+  "why": "Sunday looks best: about 51\" of new snow up high this week; cold, freezing level near 2,800 ft.",
   "color": "#22c55e",
   "rgb": [
     34,
@@ -27,8 +27,8 @@
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 29,
-          "max_freezing_level_ft": 2953,
+          "max_gust_kmh": 23,
+          "max_freezing_level_ft": 3248,
           "notes": []
         },
         "upper": {
@@ -39,8 +39,8 @@
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 26,
-          "max_freezing_level_ft": 2395,
+          "max_gust_kmh": 19,
+          "max_freezing_level_ft": 2658,
           "notes": []
         }
       }
@@ -48,32 +48,32 @@
     {
       "date": "2027-01-03",
       "day": "Sunday",
-      "score": 95,
+      "score": 97,
       "lead_days": 1,
       "flags": [],
       "points": {
         "base": {
-          "score": 90.87178481921005,
-          "fresh_cm": 70.1,
-          "fresh_effective_cm": 47.9,
+          "score": 94.95362488776652,
+          "fresh_cm": 82.0,
+          "fresh_effective_cm": 59.7,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 42,
-          "max_freezing_level_ft": 2658,
+          "max_gust_kmh": 46,
+          "max_freezing_level_ft": 3051,
           "notes": []
         },
         "upper": {
-          "score": 97.72001198587891,
-          "fresh_cm": 116.5,
-          "fresh_effective_cm": 75.6,
+          "score": 98.83097486214038,
+          "fresh_cm": 129.9,
+          "fresh_effective_cm": 89.0,
           "last_ruin": null,
           "ruin_started": null,
           "ruin_kind": null,
           "day_rain_mm": 0.0,
-          "max_gust_kmh": 38,
-          "max_freezing_level_ft": 2658,
+          "max_gust_kmh": 46,
+          "max_freezing_level_ft": 2822,
           "notes": []
         }
       }
@@ -82,13 +82,13 @@
   "base_depth_in": 52.0,
   "avalanche": {
     "zone": "West Slopes North",
-    "level": 3,
-    "label": "Considerable",
-    "travel_advice": "Dangerous avalanche conditions. Careful snowpack evaluation, cautious route-finding and conservative decision-making essential.",
-    "end_date": "2027-01-02T02:00:00",
+    "level": 2,
+    "label": "Moderate",
+    "travel_advice": "Heightened avalanche conditions on specific terrain features. Evaluate snow and terrain carefully; identify features of concern.",
+    "end_date": "2027-01-03T02:00:00",
     "link": "https://nwac.us/forecasts/avalanche/west-slopes-north"
   },
-  "updated_at": "2027-01-01T15:49-08:00",
+  "updated_at": "2027-01-01T22:41-08:00",
   "data_age_note": null,
   "version": "0.1.0"
 }
